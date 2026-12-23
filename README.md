@@ -1,6 +1,6 @@
  <div align="center">
 
-<img src="Toumik-Profile.png" alt="Toumik Haque — Profile Banner" width="100%" />
+<img src="Toumik-Cover.png" alt="Toumik Haque — Profile Banner" width="100%" />
 
 # Hi, I'm Toumik Haque 👋
 
